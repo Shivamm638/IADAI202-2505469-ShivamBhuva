@@ -2,7 +2,7 @@
 
 An interactive **Streamlit** dashboard that analyses **2.1 million hospital stays** from New York State's SPARCS database. It helps hospital administrators, clinicians and operations managers plan beds, control costs and compare hospitals fairly.
 
-### 🔗 Live app: **https://YOUR-APP-NAME.streamlit.app**
+### 🔗 Live app:[ **https://YOUR-APP-NAME.streamlit.app**](https://iadai202-2505469-shivambhuva-ygkcg8nyqzd3abeb8xt5xg.streamlit.app/)
 > ⚠️ Replace the link above with your own Streamlit Cloud URL after deploying (see [Deployment](#8-deployment-streamlit-community-cloud)).
 
 | | |
